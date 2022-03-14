@@ -5,6 +5,6 @@ O fluxograma é:
 **colocar imagem aqui**
 
 Os métodos são descritos em:
-* SMAP
+* [SMAP](https://github.com/Raphael-18/projeto-de-pesquisa/wiki/SMAP)
 * Muskingum
 * Muskingum Reverso (pensar em um nome mais bonito)
