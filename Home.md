@@ -2,7 +2,7 @@ Bem-vindos ao projeto de pesquisa!
 
 Veja o fluxograma elaborado abaixo:
 
-**colocar imagem aqui**
+[[/images/Fluxograma.jpg|Fluxo]]
 
 Os métodos são descritos em:
 * [SMAP](https://github.com/Raphael-18/projeto-de-pesquisa/wiki/SMAP)
