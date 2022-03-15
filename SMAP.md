@@ -24,4 +24,4 @@ Depois de aplicar as equações,
 \begin{align*}
   Q &= \left[\left(E_{d} + E_{b}\right) \times A_{d}\right] / 86.4
 \end{align*}
-``
+```
