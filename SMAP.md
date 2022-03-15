@@ -1,4 +1,4 @@
-SMAP, ou *Soil Moisture Accounting Procedure*, é um modelo determinístico tipo chuva-vazão elaborado por Lopes *et al*. (1982) que separa escoamentos conforme o método norte-americano SCS (*Soil Conservation Service*); de Campos *et al*. (2018), sua representação de armazenamentos e escoamentos d'água segue uma abordagem conceitual de reservatórios fictícios lineares. Como requer poucos parâmetros de entrada, seu uso torna-se notavelmente proveitoso por ser computacionalmente econômico. Com o esquema apresentado (vide figura),
+SMAP, ou *Soil Moisture Accounting Procedure*, é um modelo determinístico tipo chuva-vazão elaborado por Lopes *et al*. [(1982)](#3) que separa escoamentos conforme o método norte-americano SCS (*Soil Conservation Service*); de Campos *et al*. [(2018)](#1), sua representação de armazenamentos e escoamentos d'água segue uma abordagem conceitual de reservatórios fictícios lineares. Como requer poucos parâmetros de entrada, seu uso torna-se notavelmente proveitoso por ser computacionalmente econômico. Com o esquema apresentado, adaptado de Cavalcante *et al*. [(2018)](#2),
 
 <div align="center">[[/images/SMAP.jpg| height = 350px]]</div>
 <div align="center"><sup>SMAP e seus reservatórios esquematizados</sup></div>
@@ -25,3 +25,8 @@ Depois de aplicar as equações (1) a (3),
   Q &= \left[\left(E_{d} + E_{b}\right) \times A_{d}\right] / 86.4
 \end{align}
 ```
+
+#### Referências
+<a id="1"><sub>CAMPOS, D. O. *et al*. Application of the SMAP hydrological model in the determination of water production in a coastal watershed. **Revista Brasileira de Geografia Física**. v.11, n.1. 2018.</sub></a><br/>
+<a id="2"><sub>CAVALCANTE, M. R. G. *et al*. Flash flood in the mountainous region of Rio de Janeiro state (Brazil) in 2011: part I - calibration watershed through hydrological SMAP model. **Natural Hazards**. v.102, n.3. 2020.</sub></a><br/>
+<a id="3"><sub>LOPES, J. E. G. *et al*. SMAP: A simplified hydrologic model. **Applied Modeling in Catchment Hydrology**. 1982.</sub></a>
