@@ -1,8 +1,9 @@
-Bem-vindos ao projeto de pesquisa!
+### Bem-vindos ao projeto de pesquisa!
 
 Veja o fluxograma elaborado abaixo:
 
-[[/images/Fluxograma.jpg|Fluxo]]
+<div align="center">[[/images/Fluxograma.jpg| height = 350px]]</div>
+<div align="center"><sup>Fluxograma original (atualizar)</sup></div>
 
 Os métodos são descritos em:
 * [SMAP](https://github.com/Raphael-18/projeto-de-pesquisa/wiki/SMAP)
