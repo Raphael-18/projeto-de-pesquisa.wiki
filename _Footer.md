@@ -1,0 +1,1 @@
+<sub>Para visualizar corretamente fórmulas e variáveis matemáticas, baixe gratuitamente o plug-in [xhub](https://chrome.google.com/webstore/detail/xhub/anidddebgkllnnnnjfkmjcaallemhjee/related) para o navegador Google Chrome.</sub>
