@@ -1,10 +1,13 @@
-Bom vindos ao projeto de pesquisa!
+Bem-vindos ao projeto de pesquisa!
 
-O fluxograma é:
+Veja o fluxograma elaborado abaixo:
 
 **colocar imagem aqui**
 
 Os métodos são descritos em:
 * [SMAP](https://github.com/Raphael-18/projeto-de-pesquisa/wiki/SMAP)
 * Muskingum
-* Muskingum Reverso (pensar em um nome mais bonito)
+  * Downstream
+  * Upstream
+
+<sub>Para visualizar corretamente fórmulas e variáveis matemáticas, baixe gratuitamente o plug-in [xhub](https://chrome.google.com/webstore/detail/xhub/anidddebgkllnnnnjfkmjcaallemhjee/related) para o navegador Google Chrome.</sub>
