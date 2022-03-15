@@ -19,9 +19,9 @@ Acima, $`R_{\text{solo}}`$ corresponde a um reservatório associado ao solo em 
 4. $`E_{d} = R_{\text{sup}} \times (1 - 0.5^{1 / k2t})`$
 5. $`E_{b} = R_{\text{sub}} \times (1 - 0.5^{1 / kkt})`$
 
-Depois de aplicar as equações,
+Depois de aplicar as equações (1) a (3),
 ```math
-\begin{align*}
+\begin{align}
   Q &= \left[\left(E_{d} + E_{b}\right) \times A_{d}\right] / 86.4
-\end{align*}
+\end{align}
 ```
