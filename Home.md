@@ -8,7 +8,5 @@ Veja o fluxograma elaborado abaixo:
 Os métodos são descritos em:
 * [SMAP](https://github.com/Raphael-18/projeto-de-pesquisa/wiki/SMAP)
 * Muskingum
-  * Downstream
-  * Upstream
 
 <sub>Para visualizar corretamente fórmulas e variáveis matemáticas, baixe gratuitamente o plug-in [xhub](https://chrome.google.com/webstore/detail/xhub/anidddebgkllnnnnjfkmjcaallemhjee/related) para o navegador Google Chrome.</sub>
