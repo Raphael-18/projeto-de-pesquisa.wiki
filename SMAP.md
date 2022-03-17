@@ -1,3 +1,5 @@
+### Conceitos
+
 SMAP, ou *Soil Moisture Accounting Procedure*, é um modelo determinístico tipo chuva-vazão elaborado por Lopes *et al*. [(1982)](#3) que separa escoamentos conforme o método norte-americano SCS (*Soil Conservation Service*); de Campos *et al*. [(2018)](#1), sua representação de armazenamentos e escoamentos d'água segue uma abordagem conceitual de reservatórios fictícios lineares. Como requer poucos parâmetros de entrada, seu uso torna-se notavelmente proveitoso por ser computacionalmente econômico. Com o esquema apresentado, adaptado de Cavalcante *et al*. [(2018)](#2),
 
 <div align="center">[[/images/SMAP.jpg| height = 350px]]</div>
