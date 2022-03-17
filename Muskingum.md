@@ -35,7 +35,7 @@ Entretanto, feito um estudo prévio, esta solução mostrou-se computacionalment
 \end{equation}
 ```
 
-em que cada taxa de variação de armazenamento $dS/dt$ é calculada conforme
+em que cada taxa de variação de armazenamento $`dS/dt`$ é calculada conforme
 
 ```math
 \begin{equation}
