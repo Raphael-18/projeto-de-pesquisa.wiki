@@ -2,7 +2,7 @@
 
 Veja o fluxograma elaborado abaixo:
 
-<div align="center">[[/images/Fluxograma.jpg| height = 500px]]</div>
+<div align="center">[[/images/Fluxograma.jpg| height = 300px]]</div>
 <div align="center"><sup>Fluxograma de projeto</sup></div>
 
 Os métodos são descritos em:
