@@ -1,11 +1,11 @@
 ### Conceitos
 
-SMAP, ou *Soil Moisture Accounting Procedure*, é um modelo determinístico tipo chuva-vazão elaborado por Lopes *et al*. [(1982)](#3) que separa escoamentos conforme o método norte-americano SCS (*Soil Conservation Service*); de Campos *et al*. [(2018)](#1), sua representação de armazenamentos e escoamentos d'água segue uma abordagem conceitual de reservatórios fictícios lineares. Como requer poucos parâmetros de entrada, seu uso torna-se notavelmente proveitoso por ser computacionalmente econômico. Com o esquema apresentado, adaptado de Cavalcante *et al*. [(2018)](#2),
+SMAP, ou *Soil Moisture Accounting Procedure*, é um modelo determinístico tipo chuva-vazão elaborado por Lopes *et al*. [(1982)](#1) que separa escoamentos conforme o método norte-americano SCS, ou *Soil Conservation Service* [(1956)](#2). Em sua versão diária, o modelo segue a representação de armazenamentos e escoamentos d'água de acordo com uma abordagem conceitual de três reservatórios fictícios lineares:
 
 <div align="center">[[/images/SMAP.jpg| height = 350px]]</div>
 <div align="center"><sup>SMAP e seus reservatórios esquematizados</sup></div>
 
-verifica-se que num passo diário valem as relações
+Em um passo diário valem as relações
 ```math
 \begin{alignat}{2}
   R_{\text{solo } (i + 1)} &= R_{\text{solo } (i)} &&+ P - E_{s}  - E_{r} - \text{rec} \\
@@ -13,7 +13,7 @@ verifica-se que num passo diário valem as relações
   R_{\text{sup }  (i + 1)} &= R_{\text{sup }  (i)} &&+ E_{s} - E_{d}
 \end{alignat}
 ```
-Acima, $`R_{\text{solo}}`$ corresponde a um reservatório associado ao solo em sua zona aerada, $`R_{\text{sub}}`$ àquele junto à chamada zona saturada e $`R_{\text{sup}}`$ a um reservatório superficial. $`E_{s}`$, $`E_{d}`$ e $`E_{b}`$ referem-se a escoamentos superficial, direto e básico, respectivamente, enquanto $`E_{r}`$ equivale à evapotranspiração real, $`P`$ à precipitação e $`\text{rec}`$ à recarga subterrânea (unidades todas dadas em milímetros). Para aplicar o modelo, utiliza-se uma série de chuvas e vazões diárias observadas, além de evapotranspirações diárias potenciais $`E_{p}`$, todas necessárias para calibrar seis parâmetros: capacidade de saturação $`\text{SAT}`$ (mm), constante $`k2t`$ de recessão de $`E_{s}`$ (dias), recarga subterrânea $`\text{crec}`$ (%), abstração inicial $`A_{i}`$ (mm), capacidade de campo $`\text{capc}`$ (%) e constante $`kkt`$ de recessão de $`E_{b}`$ (dias). Por meio de valores para o teor de umidade inicial $`\text{TU}_{\text{in.}}`$ assim como o escoamento básico inicial $`E_{b \text{ in.}}`$, conhecendo a área de drenagem $`A_{d}`$ de interesse, inicialmente faz-se
+Acima, $`R_{\text{solo}}`$ corresponde a um reservatório associado ao solo em sua zona aerada, $`R_{\text{sub}}`$ àquele junto à chamada zona saturada e $`R_{\text{sup}}`$ a um reservatório superficial. $`E_{s}`$, $`E_{d}`$ e $`E_{b}`$ referem-se a escoamentos superficial, direto e básico, respectivamente, enquanto $`E_{r}`$ equivale à evapotranspiração real, $`P`$ à precipitação e $`\text{rec}`$ à recarga subterrânea (unidades todas dadas em milímetros). Para aplicar o modelo, utiliza-se séries de chuvas e vazões diárias observadas, além de evapotranspirações diárias potenciais $`E_{p}`$, todas necessárias para calibrar seis parâmetros: capacidade de saturação $`\text{SAT}`$ (mm), constante $`k2t`$ de recessão de $`E_{s}`$ (dias), recarga subterrânea $`\text{crec}`$ (%), abstração inicial $`A_{i}`$ (mm), capacidade de campo $`\text{capc}`$ (%) e constante $`kkt`$ de recessão de $`E_{b}`$ (dias). Por meio de valores para o teor de umidade inicial $`\text{TU}_{\text{in.}}`$ assim como o escoamento básico inicial $`E_{b \text{ in.}}`$, conhecendo a área de drenagem $`A_{d}`$ de interesse, inicialmente faz-se
 ```math
 \begin{align}
   R_{\text{solo in.}} &= \text{TU}_{\text{in.}} \times \text{SAT} \\
@@ -36,6 +36,5 @@ Depois de aferir os reservatórios com as três relações iniciais (1) a (3), c
 ```
 
 #### Referências
-<a id="1"><sub>CAMPOS, D. O. *et al*. Application of the SMAP hydrological model in the determination of water production in a coastal watershed. **Revista Brasileira de Geografia Física**. v.11, n.1. 2018.</sub></a><br/>
-<a id="2"><sub>CAVALCANTE, M. R. G. *et al*. Flash flood in the mountainous region of Rio de Janeiro state (Brazil) in 2011: part I - calibration watershed through hydrological SMAP model. **Natural Hazards**. v.102, n.3. 2020.</sub></a><br/>
-<a id="3"><sub>LOPES, J. E. G. *et al*. SMAP: A simplified hydrologic model. **Applied Modeling in Catchment Hydrology**. 1982.</sub></a>
+<a id="1"><sub>LOPES, J. E. G. *et al*. SMAP: A simplified hydrologic model. **Applied Modeling in Catchment Hydrology**. 1982.</sub></a><br/>
+<a id="2"><sub>SOIL CONSERVATION SERVICE. Hydrology, National Engineering Handbook, Supplement A, Section 4, Chapter 10. Washington, D.C., (1956, 1964, 1971, 1972, 1985).</sub></a>
