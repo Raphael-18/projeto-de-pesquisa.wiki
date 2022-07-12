@@ -2,8 +2,8 @@
 
 Veja o fluxograma elaborado abaixo:
 
-<div align="center">[[/images/Fluxograma2.jpg| height = 500px]]</div>
-<div align="center"><sup>Fluxograma de projeto (<i>necessário validar/corrigir</i>)</sup></div>
+<div align="center">[[/images/Fluxograma.jpg| height = 500px]]</div>
+<div align="center"><sup>Fluxograma de projeto</sup></div>
 
 Os métodos são descritos em:
 
