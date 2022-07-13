@@ -1,6 +1,6 @@
 ### Conceitos
 
-Das [(2009)](#1) explica que as propriedades de cursos d’água naturais de resistência ao escoamento causam a atenuação de hidrogramas de cheia durante sua passagem ao longo destes rios. Modelos de deslocamento, ou routing, servem para traçar hidrogramas de jusante atenuados a partir de hidrogramas de montante conhecidos. Um exemplo de modelo de translação e abatimento de cheias em canais hidráulicos é o método de Muskingum, desenvolvido por McCarthy [(1938)](#2) para estudar o Rio Muskingum em Ohio, Estados Unidos.
+Das [(2009)](#1) explica que as propriedades de cursos d’água naturais de resistência ao escoamento causam a atenuação de hidrogramas de cheia durante sua passagem ao longo destes rios. Modelos de deslocamento, ou *routing*, servem para traçar hidrogramas de jusante atenuados a partir de hidrogramas de montante conhecidos. Um exemplo de modelo de translação e abatimento de cheias em canais hidráulicos é o método de Muskingum, desenvolvido por McCarthy [(1938)](#2) para estudar o Rio Muskingum em Ohio, Estados Unidos.
 
 A equação hidrológica de continuidade é expressa por
 
