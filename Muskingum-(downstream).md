@@ -14,7 +14,7 @@ em que $`I`$ equivale ao hidrograma de entrada, $`O`$ ao de saída e $`S`$ ao ar
 
 ```math
 \begin{equation}
-  S_{i + 1} - S_{i} = \left(\Delta t / 2\right) \left[\left(I_{i + 1} + I_{i}\right) - \left(O_{I + 1} + O_{I}\right)\right]
+  S_{i + 1} - S_{i} = \left(\Delta t / 2\right) \left[\left(I_{i + 1} + I_{i}\right) - \left(O_{i + 1} + O_{i}\right)\right]
 \end{equation}
 ```
 
@@ -22,7 +22,7 @@ O modelo linear de armazenamento de Muskingum, por outro lado, como apresentado 
 
 ```math
 \begin{equation}
-  S = K \left[x \, I + \left(1 - x\right) Q\right]
+  S = K \left[X \, I + \left(1 - X\right) Q\right]
 \end{equation}
 ```
 
