@@ -64,7 +64,7 @@ Por último, a fim de acelerar a estimativa, ou chutes, de hidrogramas de entrad
 
 em que $`\alpha`$ é calibrável por tentativa e erro (a adoção de $`\alpha = 0.4`$ leva o método de routing por diferenças finitas a um ótimo com até 20 iterações). O fluxograma de Budiawan [(1990)](#3) elucida a nomenclatura de variáveis e o passo a passo de computação:
 
-<div align="center">[[/images/UR.jpg| height = 900px]]</div>
+<div align="center">[[/images/UR.jpg| height = 1000px]]</div>
 <div align="center"><sup><i>Upstream routing</i> por diferenças finitas</sup></div>
 
 #### Referências
