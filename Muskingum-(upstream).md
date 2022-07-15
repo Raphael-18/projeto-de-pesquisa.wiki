@@ -14,7 +14,7 @@ Como $`O_{i}`$ e $`O_{i+1}`$ são conhecidos e fixos, seus termos não perpetuam
 - em $`t + 2 \Delta t`$ o erro torna-se $`x^{2} \Delta t`$
 - em $`t + n \Delta t`$ o erro torna-se $`x^{n} \Delta t`$
 
-Budiawan [(1990)](#3) prova que não é possível escolher um passo $`\Delta t`$ em função de $`K`$ e $`X`$ tal que $`\left\lvert-C_{2}/C_{1}\right\rvert \leq 1`$ (exceto para $`x = 0`$, valor pouco provável fisicamente). Em sua tese, ele propõe uma forma alternativa de formular este *routing* para montante: o autor descreve uma técnica de diferenças finitas de primeira ordem que contorna a dificuldade inerente ao problema inicial e produz resultados satisfatórios e coerentes. Primeiramente, é necessário reescrever a equação de continuidade hidrológica como
+Budiawan [(1990)](#3) prova que não é possível escolher um passo $`\Delta t`$ em função de $`K`$ e $`X`$ tal que $`\left\lvert-C_{2}/C_{1}\right\rvert \leq 1`$ (exceto para $`X = 0`$, valor pouco provável fisicamente). Em sua tese, ele propõe uma forma alternativa de formular este *routing* para montante: o autor descreve uma técnica de diferenças finitas de primeira ordem que contorna a dificuldade inerente ao problema inicial e produz resultados satisfatórios e coerentes. Primeiramente, é necessário reescrever a equação de continuidade hidrológica como
 
 ```math
 \begin{equation}
@@ -30,7 +30,7 @@ Por meio de diferenças finitas e um esquema central de dois pontos, a taxa de v
 \end{equation}
 ```
 
-em que, como é conhecido de Muskingum, $`S = K \left[XI + \left(1 - X \right) Q\right]`$. A equação diferencial de continuidade impõe ao problema a formulação de condições de contorno. Deste modo, em $`t = 0`$ assume-se $`I_{0} = O_{0}`$ e $`dS/dt\rvert_{0} = 0`$. De modo semelhante, em $`t =  n-1`$ faz-se
+em que, como é conhecido de Muskingum, $`S = K \left[XI + \left(1 - X \right) O\right]`$. A equação diferencial de continuidade impõe ao problema a formulação de condições de contorno. Deste modo, em $`t = 0`$ assume-se $`I_{0} = O_{0}`$ e $`dS/dt\rvert_{0} = 0`$. De modo semelhante, em $`t =  n-1`$ faz-se
 
 ```math
 \begin{equation}
@@ -64,7 +64,7 @@ Por último, a fim de acelerar a estimativa, ou chutes, de hidrogramas de entrad
 
 em que $`\alpha`$ é calibrável por tentativa e erro (a adoção de $`\alpha = 0.4`$ leva o método de routing por diferenças finitas a um ótimo com até 20 iterações). O fluxograma de Budiawan [(1990)](#3) elucida a nomenclatura de variáveis e o passo a passo de computação:
 
-<div align="center">[[/images/UR.jpg| height = 500px]]</div>
+<div align="center">[[/images/UR.jpg| height = 700px]]</div>
 <div align="center"><sup>*Upstream routing* por diferenças finitas</sup></div>
 
 #### Referências
