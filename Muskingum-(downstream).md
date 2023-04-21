@@ -33,7 +33,7 @@ A fim de obter um hidrograma de saída a partir de um de entrada e, calibradas e
 ```math
 \begin{align}
   k_{1} &= -\left(\frac{1}{1 - X}\right) \left[\left(\frac{S_{t}}{K}\right)^{m^{-1}} - I_{t}\right] \\
-  k_{2} &= -\left(\frac{1}{1 - X}\right) \left[\left(\frac{S_{t} + 0.5 \Delta t \, k_{1}}{K}\right)^{m^{-1}} - \left(\frac{I_{t} + I_{t + 1}}{2}\right)\right]
+  k_{2} &= -\left(\frac{1}{1 - X}\right) \left[\left(\frac{S_{t} + 0.5 \Delta t \, k_{1}}{K}\right)^{m^{-1}} - \left(\frac{I_{t} + I_{t + 1}}{2}\right)\right] \\
   k_{3} &= -\left(\frac{1}{1 - X}\right) \left[\left(\frac{S_{t} + 0.5 \Delta t \, k_{2}}{K}\right)^{m^{-1}} - \left(\frac{I_{t} + I_{t + 1}}{2}\right)\right] \\
   k_{4} &= -\left(\frac{1}{1 - X}\right) \left[\left(\frac{S_{t} + 1.0 \Delta t \, k_{3}}{K}\right)^{m^{-1}} - I_{t + 1}\right]
 \end{align}
