@@ -10,15 +10,22 @@ Uma forma direta de calcular os despachos necessários para suprir as demandas h
   k_{4}' &= \left(\frac{1}{X'}\right) \left[\left(\frac{S_{t} + 1.0 \Delta t \, k_{3}'}{K'}\right)^{m'^{-1}} - O_{t - 1}\right]
 \end{align}
 ```
+
 Com eles, o armazenamento anterior é aferido com
+
 ```math
 \begin{align}
   S_{t - 1} &= S_{t} - \Delta t \left(\frac{k_{1}' + 2 k_{2}' + 2 k_{3}' + k_{4}'}{6}\right)
-%\end{align}
-\intertext{Para concluir o passo de tempo e obter a ordenada de montante procurada, faz-se}
-%\begin{align}
+\end{align}
+```
+
+Para concluir o passo de tempo e obter a ordenada de montante procurada, faz-se
+
+```math
+\begin{align}
   I_{t - 1} &= \frac{\left(S_{t} / K'\right)^{m'^{-1}} - (1 - X') O_{t}}{X'}
 \end{align}
+````
 
 Mediante um hidrograma de saída de $n$ ordenadas, o método é aplicado de $t = n - 1$ a $1$.
 
