@@ -11,4 +11,4 @@ Os métodos são descritos em:
 - [Dados utilizados](https://github.com/Raphael-18/projeto-de-pesquisa/wiki/Dados-utilizados)
 - [Muskingum (downstream)](https://github.com/Raphael-18/projeto-de-pesquisa/wiki/Muskingum-(downstream))
 - [Muskingum (upstream)](https://github.com/Raphael-18/projeto-de-pesquisa/wiki/Muskingum-(upstream))
-- [SMAP](https://github.com/Raphael-18/projeto-de-pesquisa/wiki/SMAP-(previs%C3%A3o))
+- [SMAP](https://github.com/Raphael-18/projeto-de-pesquisa/wiki/SMAP)
